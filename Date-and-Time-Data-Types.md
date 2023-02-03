@@ -1,0 +1,1 @@
+This page contains information on how `pxmysql` handles MySQL Date and Time Data Types.
