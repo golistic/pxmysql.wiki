@@ -23,7 +23,7 @@ import (
 )
 
 func main() {
-	db, err := sql.Open("mysqlpx", "Scott:tiger@tcp(127.0.0.1:33060)/")
+	db, err := sql.Open("mysqlpx", "scott:tiger@tcp(127.0.0.1:33060)/")
 	if err != nil {
 		log.Fatal(err)
 	}
